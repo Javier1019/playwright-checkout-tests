@@ -1,0 +1,7 @@
+username,password,userType,expectedResult
+standard_user,secret_sauce,standard,success
+locked_out_user,secret_sauce,locked,locked
+problem_user,secret_sauce,problematic,success
+performance_glitch_user,secret_sauce,slow,success
+error_user,secret_sauce,error,success
+visual_user,secret_sauce,visual,success
